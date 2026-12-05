@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142c4e">
+  <meta name="description" content="CampusFix helps students report and track campus infrastructure issues.">
+  <title>CampusFix | Campus Infrastructure Reporter</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--navy:#142c4e;--navy2:#1d3c64;--blue:#3167d5;--blue-light:#edf3ff;--ink:#17253b;--muted:#6c7889;--line:#e4e9f0;--bg:#f6f8fb;--white:#fff;--green:#16835c;--amber:#a96a08;--red:#bd4545;--shadow:0 14px 38px rgba(24,48,79,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;font-size:15px;line-height:1.55}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}.topbar{height:auto;min-height:78px;padding:12px max(5vw,24px);display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}.brand-icon{width:42px;height:42px;border-radius:13px;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 22px Manrope}.brand-name{font:800 18px Manrope;line-height:1.1}.brand-name>span{color:var(--blue)}.brand-name small{display:block;margin-top:5px;color:#8290a1;font:500 10px 'DM Sans';letter-spacing:.03em}.nav{display:flex;align-items:center;gap:6px}.nav-btn{border:0;background:transparent;color:#657286;padding:10px 15px;border-radius:9px;cursor:pointer;font-weight:600}.nav-btn:hover,.nav-btn.active{background:var(--blue-light);color:var(--blue)}.container{max-width:1160px;margin:0 auto;padding:34px 28px 70px}.hidden{display:none!important}.hero{min-height:380px;background:linear-gradient(115deg,#142c4e,#244b78);border-radius:23px;color:#fff;padding:48px 6%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;overflow:hidden;position:relative}.hero:after{content:'';position:absolute;width:440px;height:440px;border:1px solid rgba(255,255,255,.08);border-radius:50%;right:-120px;top:-230px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.16em;color:var(--blue);display:block;margin-bottom:10px}.hero .eyebrow{color:#a8c5ff}.hero h1{font:800 clamp(38px,5vw,58px)/1.08 Manrope;margin:12px 0 16px;letter-spacing:-.045em}.hero h1 em{font-style:normal;color:#9fc1ff}.hero-copy>p{color:#d0dced;max-width:490px;font-size:15px;margin:0 0 25px}.button{display:inline-flex;align-items:center;justify-content:center;gap:13px;border:0;border-radius:9px;padding:12px 17px;font-weight:700;cursor:pointer;transition:transform .15s,background .15s;font-size:13px}.button:hover{transform:translateY(-1px)}.button-primary{background:var(--blue);color:#fff}.button-primary:hover{background:#2558bd}.button-light{background:#fff;color:var(--navy)}.button-outline{background:#fff;border:1px solid var(--line);color:var(--ink)}.button-dark{background:var(--navy);color:#fff}.hero-note{margin-top:25px;color:#b9c9dc;font-size:11px}.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#6ce0ae;margin-right:8px}.hero-visual{height:290px;position:relative;display:grid;place-items:center}.visual-orbit{position:absolute;border:1px solid rgba(255,255,255,.16);border-radius:50%;width:285px;height:285px}.orbit-two{width:220px;height:220px;border-style:dashed}.visual-card{position:relative;z-index:1;width:245px;min-height:220px;background:#fff;color:var(--ink);padding:22px;border-radius:16px;box-shadow:0 25px 50px rgba(0,0,0,.2);transform:rotate(-4deg)}.visual-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}.visual-check{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#e4f7ef;color:var(--green);font-weight:800}.visual-tag{font-size:8px;letter-spacing:.12em;font-weight:800;color:var(--green)}.visual-card strong{font:800 22px/1.2 Manrope}.visual-lines{margin-top:20px}.visual-lines i{display:block;height:5px;border-radius:5px;background:#edf0f5;margin-top:7px;width:100%}.visual-lines i:nth-child(2){width:78%}.visual-lines i:nth-child(3){width:56%}.visual-card-foot{border-top:1px solid #edf0f4;margin-top:18px;padding-top:12px;display:flex;justify-content:space-between;color:#8793a4;font-size:9px}.float-chip{position:absolute;background:#fff;color:var(--navy);border-radius:8px;padding:9px 12px;font-size:10px;font-weight:700;box-shadow:var(--shadow);z-index:2}.chip-one{top:26px;right:4px}.chip-two{bottom:28px;left:0}.content-section{margin-top:55px}.section-head,.page-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px}.section-head h2,.page-heading h1{font:800 30px/1.2 Manrope;margin:0 0 8px;letter-spacing:-.03em}.section-head p,.page-heading p{margin:0}.muted{color:var(--muted)}.section-index,.admin-stamp{font-size:10px;font-weight:800;letter-spacing:.1em;color:#7d8ca0;border:1px solid var(--line);background:#fff;border-radius:7px;padding:8px 11px;white-space:nowrap}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.form-panel{padding:28px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 22px}.form-grid label,.login-form label{font-size:12px;font-weight:700;color:#33445b;display:flex;flex-direction:column;gap:8px}.required{color:#d24c4c}.optional{font-size:10px;color:#8b96a5;font-weight:500}.form-grid input,.form-grid select,.form-grid textarea,.login-form input,.search-row input,.toolbar-controls input,.toolbar-controls select{width:100%;border:1px solid #dfe5ed;background:#fff;border-radius:8px;padding:12px 13px;color:var(--ink);outline:none;font-size:13px;min-width:0}.form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus,.login-form input:focus,.search-row input:focus,.toolbar-controls input:focus,.toolbar-controls select:focus{border-color:#6c95e7;box-shadow:0 0 0 3px rgba(49,103,213,.1)}.form-grid textarea{resize:vertical;min-height:110px}.full{grid-column:1/-1}.field-hint{font-size:10px;color:#8995a5;text-align:right;margin-top:-3px}.form-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}.tiny{font-size:11px}.form-bottom p{margin:0}.message{font-size:12px;color:var(--green);font-weight:600;margin:12px 0 0;min-height:0}.how-it-works{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:32px 10px 0}.how-it-works>div{position:relative;padding-left:48px}.how-num{position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:#eaf0fc;color:var(--blue);display:grid;place-items:center;font-weight:800}.how-it-works b{font:700 14px Manrope}.how-it-works p{margin:5px 0;color:var(--muted);font-size:12px}.page-heading{margin:8px 0 25px}.page-heading h1{font-size:34px}.search-panel{padding:20px 22px;margin-bottom:28px}.search-panel>label{font-size:12px;font-weight:700;display:block;margin-bottom:9px}.search-row{display:flex;gap:9px}.search-row input{flex:1}.search-panel p{margin:9px 0 0}.list-heading,.admin-toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:0 0 15px}.list-heading h2,.admin-toolbar h2{font:800 19px Manrope;margin:0 0 4px}.list-heading p,.admin-toolbar p{margin:0}.count-pill{background:#eaf0fc;color:var(--blue);font-size:11px;font-weight:700;border-radius:20px;padding:7px 11px}.report-list{display:grid;gap:12px}.report-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:19px 20px;display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:20px;box-shadow:0 5px 18px rgba(24,48,79,.035)}.report-card h3{font:700 16px Manrope;margin:10px 0 5px}.report-card>div>p{font-size:12px;color:#637187;margin:0 0 13px;white-space:pre-wrap;overflow-wrap:anywhere}.report-top{display:flex;flex-wrap:wrap;gap:6px}.tag{display:inline-flex;align-items:center;border-radius:20px;background:#f0f3f7;color:#5d6b7f;padding:4px 8px;font-size:9px;font-weight:700}.status-pending{background:#fff4df;color:#98620a}.status-in-progress{background:#eaf1ff;color:#315db1}.status-resolved{background:#e5f6ee;color:#16734f}.priority-high{background:#ffeded;color:#b23b3b}.priority-low{background:#f0f3f7;color:#697587}.report-meta{display:flex;flex-wrap:wrap;gap:7px 17px;color:#8390a0;font-size:10px}.admin-controls{border-left:1px solid var(--line);padding-left:18px;display:flex;flex-direction:column;justify-content:center;gap:8px}.admin-controls label{font-size:10px;font-weight:700;color:#6e7b8d}.admin-controls select{width:100%;padding:10px;border:1px solid var(--line);border-radius:7px;background:#fff;font-size:11px;color:var(--ink)}.empty-state{background:#fff;border:1px dashed #d7dfe9;border-radius:13px;text-align:center;padding:42px 20px;color:var(--muted);font-size:12px}.empty-state b{display:block;font:700 16px Manrope;color:var(--ink);margin-bottom:5px}.login-panel{max-width:600px;margin:0 auto;padding:28px;display:grid;grid-template-columns:48px 1fr;gap:4px 15px}.login-icon{width:44px;height:44px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;border-radius:12px;font-size:22px;grid-row:span 2}.login-panel h2{font:800 20px Manrope;margin:0 0 5px}.login-panel p{margin:0}.login-form{grid-column:2;display:flex;gap:9px;margin:18px 0 10px}.login-panel>.tiny,.login-panel>.message{grid-column:2}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:28px}.stat-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px 18px;box-shadow:0 5px 18px rgba(24,48,79,.035)}.stat-label{display:block;color:#758297;font-size:11px;font-weight:600}.stat-card strong{display:block;font:800 29px Manrope;margin:7px 0 1px}.stat-card small{font-size:10px;color:#96a0ad}.admin-toolbar{align-items:flex-end;margin-bottom:16px}.toolbar-controls{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}.toolbar-controls input{width:160px}.toolbar-controls select{width:auto;max-width:175px}.toolbar-controls .button{padding:10px 12px;font-size:11px}.admin-footnote{font-size:10px;color:#8793a3;margin-top:17px}.footer{border-top:1px solid var(--line);background:#fff;min-height:72px;padding:18px max(5vw,24px);display:flex;justify-content:space-between;align-items:center;gap:15px;color:#8994a3;font-size:10px}.footer-brand{font:800 14px Manrope;color:var(--navy)}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#142c4e;color:#fff;padding:12px 18px;border-radius:9px;font-size:12px;box-shadow:0 10px 30px rgba(0,0,0,.2);transition:.22s;z-index:30;max-width:90vw}.toast.show{opacity:1;transform:translate(-50%,0)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){.topbar{align-items:flex-start;flex-direction:column;gap:10px;padding:12px 22px}.nav{width:100%;overflow-x:auto}.nav-btn{white-space:nowrap;padding:8px 12px;font-size:12px}.container{padding:25px 18px 55px}.hero{grid-template-columns:1fr .8fr;padding:38px 5%;min-height:340px}.hero-visual{transform:scale(.85)}.toolbar-controls{justify-content:flex-start}.admin-toolbar{align-items:flex-start;flex-direction:column}.stats-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.hero{grid-template-columns:1fr;padding:34px 25px 20px}.hero-visual{height:230px;transform:scale(.82);margin-top:-3px}.hero h1{font-size:43px}.section-head,.page-heading{align-items:flex-start;flex-direction:column}.section-head h2,.page-heading h1{font-size:27px}.form-panel{padding:19px}.form-grid{grid-template-columns:1fr;gap:15px}.full{grid-column:auto}.form-bottom{align-items:flex-start;flex-direction:column}.form-bottom .button{width:100%}.how-it-works{grid-template-columns:1fr;gap:17px;padding:28px 3px}.search-row{flex-wrap:wrap}.search-row input{flex-basis:100%}.search-row button{flex:1}.report-card{grid-template-columns:1fr;padding:16px}.admin-controls{border-left:0;border-top:1px solid var(--line);padding:13px 0 0}.login-panel{grid-template-columns:1fr;padding:20px}.login-icon{grid-row:auto}.login-form,.login-panel>.tiny,.login-panel>.message{grid-column:1}.login-form{flex-direction:column}.stats-grid{gap:8px}.stat-card{padding:13px}.stat-card strong{font-size:25px}.toolbar-controls{display:grid;grid-template-columns:1fr 1fr;width:100%}.toolbar-controls input,.toolbar-controls select{width:100%;max-width:none}.toolbar-controls .button{width:100%}.footer{flex-direction:column;align-items:flex-start;gap:5px}.admin-stamp{white-space:normal}}
+
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CampusFix home">
+      <span class="brand-icon">C</span>
+      <span class="brand-name">Campus<span>Fix</span><small>Campus care, connected.</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="nav-btn active" data-view="home">Report an issue</button>
+      <button class="nav-btn" data-view="reports">Track reports</button>
+      <button class="nav-btn" data-view="admin">Admin dashboard</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="home-view" class="view">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">A BETTER CAMPUS STARTS WITH YOU</span>
+          <h1>Spot an issue.<br><em>Help fix it.</em></h1>
+          <p>Report damaged facilities, maintenance problems and safety concerns. Follow each report as the campus team works on it.</p>
+          <a class="button button-light" href="#report-panel">Report a problem <span aria-hidden="true">→</span></a>
+          <div class="hero-note"><span class="live-dot"></span> Simple reporting · Clear status updates</div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="visual-card"><div class="visual-card-top"><span class="visual-check">✓</span><span class="visual-tag">REPORT RECEIVED</span></div><strong>Every report<br>makes a difference.</strong><div class="visual-lines"><i></i><i></i><i></i></div><div class="visual-card-foot"><span>CampusFix</span><span>● ● ●</span></div></div>
+          <span class="float-chip chip-one">⌁ Water & plumbing</span><span class="float-chip chip-two">▤ Campus facilities</span>
+        </div>
+      </div>
+
+      <section class="content-section" id="report-panel">
+        <div class="section-head"><div><span class="eyebrow">CAMPUS CARE</span><h2>Submit an issue</h2><p class="muted">Tell us what needs attention. Fields marked <b>*</b> are required.</p></div><span class="section-index">01 / REPORT</span></div>
+        <form id="issue-form" class="panel form-panel">
+          <div class="form-grid">
+            <label>Issue category <span class="required">*</span>
+              <select id="category" required>
+                <option value="">Select a category</option>
+                <option>Furniture / Broken bench</option><option>Water / Leaking tap</option><option>Road / Pothole</option><option>Electrical / Lighting</option><option>Cleanliness / Waste</option><option>Classroom / Laboratory</option><option>Washroom</option><option>Other</option>
+              </select>
+            </label>
+            <label>Exact campus location <span class="required">*</span>
+              <input id="location" type="text" maxlength="120" placeholder="e.g. Block B, Room 204" required>
+            </label>
+            <label class="full">Issue title <span class="required">*</span>
+              <input id="title" type="text" maxlength="90" placeholder="e.g. Leaking tap near the library" required>
+            </label>
+            <label class="full">Description <span class="required">*</span>
+              <textarea id="description" rows="4" maxlength="600" placeholder="Describe the issue and any details that will help the maintenance team..." required></textarea>
+              <small class="field-hint"><span id="description-count">0</span>/600 characters</small>
+            </label>
+            <label>Your name <span class="optional">(optional)</span>
+              <input id="reporter" type="text" maxlength="60" placeholder="Name or leave blank to report anonymously">
+            </label>
+            <label>Priority
+              <select id="priority"><option value="Normal">Normal</option><option value="High">High</option><option value="Low">Low</option></select>
+            </label>
+          </div>
+          <div class="form-bottom"><p class="tiny muted">Please do not include passwords or other sensitive personal information.</p><button class="button button-primary" type="submit">Submit report <span aria-hidden="true">→</span></button></div>
+          <p id="form-message" class="message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="how-it-works" aria-label="How it works">
+        <div><span class="how-num">1</span><b>Report the issue</b><p>Share the category, location and details.</p></div>
+        <div><span class="how-num">2</span><b>Campus team reviews</b><p>An administrator checks and updates the report.</p></div>
+        <div><span class="how-num">3</span><b>Track the progress</b><p>Use your reference ID to check its status.</p></div>
+      </section>
+    </section>
+
+    <section id="reports-view" class="view hidden">
+      <div class="page-heading"><div><span class="eyebrow">REPORT ACTIVITY</span><h1>Track reports</h1><p class="muted">Search using your reference ID, or browse reports saved in this browser.</p></div><button class="button button-primary" data-go="home">＋ New report</button></div>
+      <div class="panel search-panel"><label for="track-search">Find a report by reference ID</label><div class="search-row"><input id="track-search" type="search" placeholder="Example: CF-A1B2C3D4"><button id="track-btn" class="button button-primary" type="button">Track report</button><button id="clear-track" class="button button-outline" type="button">Show all</button></div><p id="track-message" class="tiny muted" role="status"></p></div>
+      <div class="list-heading"><div><h2>Reports on this device</h2><p class="muted tiny">This demo stores reports in this browser only.</p></div><span id="report-total" class="count-pill">0 reports</span></div>
+      <div id="reports-list" class="report-list"></div>
+    </section>
+
+    <section id="admin-view" class="view hidden">
+      <div class="page-heading"><div><span class="eyebrow">MAINTENANCE MANAGEMENT</span><h1>Admin dashboard</h1><p class="muted">Review submissions, manage priorities and update issue status.</p></div><span class="admin-stamp">ADMIN AREA · DEMO</span></div>
+      <div id="admin-login" class="panel login-panel">
+        <div class="login-icon">⌑</div><div><h2>Administrator sign in</h2><p class="muted">Enter the classroom demo PIN to manage reports.</p></div>
+        <form id="login-form" class="login-form"><label class="sr-only" for="admin-pin">Demo PIN</label><input id="admin-pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="Enter demo PIN" required><button class="button button-primary" type="submit">Unlock dashboard</button></form>
+        <p class="tiny muted">Demo PIN: <b>2468</b> · For academic demonstration only.</p><p id="login-message" class="message" role="status"></p>
+      </div>
+      <div id="admin-content" class="hidden">
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-label">Total reports</span><strong id="total-count">0</strong><small>All submissions</small></article>
+          <article class="stat-card"><span class="stat-label">Pending</span><strong id="pending-count">0</strong><small>Awaiting review</small></article>
+          <article class="stat-card"><span class="stat-label">In progress</span><strong id="progress-count">0</strong><small>Being addressed</small></article>
+          <article class="stat-card"><span class="stat-label">Resolved</span><strong id="resolved-count">0</strong><small>Completed issues</small></article>
+        </div>
+        <div class="admin-toolbar"><div><h2>All reported issues</h2><p class="muted tiny">Change the status to keep students informed.</p></div><div class="toolbar-controls"><input id="admin-search" type="search" placeholder="Search reports..." aria-label="Search reports"><select id="status-filter" aria-label="Filter by status"><option value="All">All statuses</option><option>Pending</option><option>In Progress</option><option>Resolved</option></select><select id="category-filter" aria-label="Filter by category"><option value="All">All categories</option><option>Furniture / Broken bench</option><option>Water / Leaking tap</option><option>Road / Pothole</option><option>Electrical / Lighting</option><option>Cleanliness / Waste</option><option>Classroom / Laboratory</option><option>Washroom</option><option>Other</option></select><button id="export-btn" class="button button-outline" type="button">Export CSV ↓</button><button id="logout-btn" class="button button-dark" type="button">Lock admin</button></div></div>
+        <div id="admin-reports-list" class="report-list"></div>
+        <p class="admin-footnote">Demo note: reports are stored locally in this browser. This is not a secure, multi-user production system.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="footer-brand" href="#home">CampusFix</a><span>Student project · Campus care made easier</span><span>Built with HTML, CSS & JavaScript</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+'use strict';
+
+const STORAGE_KEY = 'campusfix_reports_v2';
+const LEGACY_KEY = 'campusfix_reports_v1';
+const ADMIN_PIN = '2468'; // Demo-only PIN. Never use client-side PINs for real security.
+let adminUnlocked = false;
+let toastTimer;
+const $ = (id) => document.getElementById(id);
+
+function readReports() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved !== null) {
+      const parsed = JSON.parse(saved);
+      return Array.isArray(parsed) ? parsed : [];
+    }
+    // Migrate reports created by the earlier CampusFix version.
+    const legacy = JSON.parse(localStorage.getItem(LEGACY_KEY) || '[]');
+    if (Array.isArray(legacy) && legacy.length) {
+      const migrated = legacy.map((r) => ({
+        ...r,
+        status: ['Pending', 'In Progress', 'Resolved'].includes(r.status) ? r.status : 'Pending',
+        updatedAt: r.updatedAt || r.createdAt || new Date().toISOString(),
+        history: Array.isArray(r.history) ? r.history : [{ status: r.status || 'Pending', at: r.createdAt || new Date().toISOString() }]
+      }));
+      writeReports(migrated);
+      return migrated;
+    }
+    return [];
+  } catch (error) {
+    console.error('Could not read CampusFix data:', error);
+    return [];
+  }
+}
+function writeReports(reports) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(reports));
+    return true;
+  } catch (error) {
+    console.error('Could not save CampusFix data:', error);
+    showToast('Could not save. Browser storage may be full or disabled.');
+    return false;
+  }
+}
+function escapeHTML(value = '') {
+  return String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+}
+function makeId() {
+  if (window.crypto && typeof window.crypto.randomUUID === 'function') return `CF-${window.crypto.randomUUID().slice(0, 8).toUpperCase()}`;
+  return `CF-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
+}
+function formatDate(value) {
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? 'Date unavailable' : date.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+}
+function statusClass(status) { return String(status || 'Pending').toLowerCase().replaceAll(' ', '-'); }
+function showToast(message) {
+  const toast = $('toast');
+  toast.textContent = message;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 3200);
+}
+function showView(view) {
+  document.querySelectorAll('.view').forEach((section) => section.classList.add('hidden'));
+  const target = $(`${view}-view`);
+  if (!target) return;
+  target.classList.remove('hidden');
+  document.querySelectorAll('.nav-btn').forEach((button) => button.classList.toggle('active', button.dataset.view === view));
+  if (view === 'reports') renderReports();
+  if (view === 'admin') renderAdmin();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+document.querySelectorAll('.nav-btn').forEach((button) => button.addEventListener('click', () => showView(button.dataset.view)));
+document.querySelectorAll('[data-go]').forEach((button) => button.addEventListener('click', () => showView(button.dataset.go)));
+
+$('description').addEventListener('input', (event) => { $('description-count').textContent = event.target.value.length; });
+$('issue-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const report = {
+    id: makeId(), category: $('category').value, location: $('location').value.trim(),
+    title: $('title').value.trim(), description: $('description').value.trim(),
+    reporter: $('reporter').value.trim() || 'Anonymous', priority: $('priority').value,
+    status: 'Pending', createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(),
+    history: [{ status: 'Pending', at: new Date().toISOString() }]
+  };
+  if (!report.category || !report.location || !report.title || !report.description) return;
+  const reports = readReports();
+  reports.unshift(report);
+  if (!writeReports(reports)) return;
+  event.target.reset();
+  $('description-count').textContent = '0';
+  $('form-message').textContent = `Report submitted successfully. Save your reference ID: ${report.id}`;
+  showToast(`Report submitted · ${report.id}`);
+  $('track-search').value = report.id;
+});
+
+function reportMarkup(report, admin = false) {
+  const status = ['Pending', 'In Progress', 'Resolved'].includes(report.status) ? report.status : 'Pending';
+  const priority = ['Low', 'Normal', 'High'].includes(report.priority) ? report.priority : 'Normal';
+  const history = Array.isArray(report.history) ? report.history : [];
+  const historyText = history.map((item) => `${escapeHTML(item.status)} · ${escapeHTML(formatDate(item.at))}`).join('  →  ');
+  return `<article class="report-card">
+    <div>
+      <div class="report-top"><span class="tag">${escapeHTML(report.category)}</span><span class="tag status-${statusClass(status)}">${escapeHTML(status)}</span><span class="tag ${priority === 'High' ? 'priority-high' : priority === 'Low' ? 'priority-low' : ''}">${escapeHTML(priority)} priority</span></div>
+      <h3>${escapeHTML(report.title)}</h3><p>${escapeHTML(report.description)}</p>
+      <div class="report-meta"><span>⌖ ${escapeHTML(report.location)}</span><span>♧ ${escapeHTML(report.reporter || 'Anonymous')}</span><span>▦ ${escapeHTML(formatDate(report.createdAt))}</span><span>ID: <b>${escapeHTML(report.id)}</b></span></div>
+      ${historyText ? `<p class="history-line"><b>Status history:</b> ${historyText}</p>` : ''}
+    </div>
+    ${admin ? `<div class="admin-controls"><label for="status-${escapeHTML(report.id)}">Update status</label><select id="status-${escapeHTML(report.id)}" data-status-id="${escapeHTML(report.id)}"><option ${status === 'Pending' ? 'selected' : ''}>Pending</option><option ${status === 'In Progress' ? 'selected' : ''}>In Progress</option><option ${status === 'Resolved' ? 'selected' : ''}>Resolved</option></select><label for="priority-${escapeHTML(report.id)}">Priority</label><select id="priority-${escapeHTML(report.id)}" data-priority-id="${escapeHTML(report.id)}"><option ${priority === 'Low' ? 'selected' : ''}>Low</option><option ${priority === 'Normal' ? 'selected' : ''}>Normal</option><option ${priority === 'High' ? 'selected' : ''}>High</option></select></div>` : ''}
+  </article>`;
+}
+function emptyMarkup(title, message) { return `<div class="empty-state"><b>${escapeHTML(title)}</b>${escapeHTML(message)}</div>`; }
+function renderReports() {
+  const reports = readReports();
+  const query = $('track-search').value.trim().toLowerCase();
+  const visible = query ? reports.filter((r) => String(r.id).toLowerCase() === query) : reports;
+  $('report-total').textContent = `${visible.length} ${visible.length === 1 ? 'report' : 'reports'}`;
+  $('reports-list').innerHTML = visible.length ? visible.map((r) => reportMarkup(r)).join('') : emptyMarkup(query ? 'No matching report found' : 'No reports submitted yet', query ? 'Check the reference ID and try again.' : 'Your submitted issues will appear here.');
+  $('track-message').textContent = query && visible.length ? 'Report found. Here is the latest status and update history.' : '';
+}
+$('track-btn').addEventListener('click', renderReports);
+$('track-search').addEventListener('keydown', (event) => { if (event.key === 'Enter') renderReports(); });
+$('clear-track').addEventListener('click', () => { $('track-search').value = ''; renderReports(); });
+
+function renderAdmin() {
+  $('admin-login').classList.toggle('hidden', adminUnlocked);
+  $('admin-content').classList.toggle('hidden', !adminUnlocked);
+  if (!adminUnlocked) return;
+  const reports = readReports();
+  $('total-count').textContent = reports.length;
+  $('pending-count').textContent = reports.filter((r) => r.status === 'Pending').length;
+  $('progress-count').textContent = reports.filter((r) => r.status === 'In Progress').length;
+  $('resolved-count').textContent = reports.filter((r) => r.status === 'Resolved').length;
+  const status = $('status-filter').value;
+  const category = $('category-filter').value;
+  const query = $('admin-search').value.trim().toLowerCase();
+  const visible = reports.filter((r) => (status === 'All' || r.status === status) && (category === 'All' || r.category === category) && (!query || [r.id, r.title, r.location, r.description, r.reporter].some((v) => String(v || '').toLowerCase().includes(query))));
+  $('admin-reports-list').innerHTML = visible.length ? visible.map((r) => reportMarkup(r, true)).join('') : emptyMarkup('No matching reports', 'Try changing the search term or filters.');
+  document.querySelectorAll('[data-status-id]').forEach((select) => select.addEventListener('change', () => updateReport(select.dataset.statusId, 'status', select.value)));
+  document.querySelectorAll('[data-priority-id]').forEach((select) => select.addEventListener('change', () => updateReport(select.dataset.priorityId, 'priority', select.value)));
+}
+function updateReport(id, field, value) {
+  const reports = readReports();
+  const report = reports.find((item) => item.id === id);
+  if (!report) return;
+  if (field === 'status' && report.status !== value) {
+    report.status = value;
+    report.history = Array.isArray(report.history) ? report.history : [];
+    report.history.push({ status: value, at: new Date().toISOString() });
+  } else if (field === 'priority') report.priority = value;
+  report.updatedAt = new Date().toISOString();
+  if (writeReports(reports)) {
+    renderAdmin();
+    showToast(field === 'status' ? `Status updated to ${value}` : `Priority updated to ${value}`);
+  }
+}
+$('login-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  if ($('admin-pin').value === ADMIN_PIN) {
+    adminUnlocked = true;
+    $('login-message').textContent = '';
+    $('admin-pin').value = '';
+    renderAdmin();
+    showToast('Admin dashboard unlocked');
+  } else $('login-message').textContent = 'Incorrect demo PIN. Please try again.';
+});
+$('logout-btn').addEventListener('click', () => { adminUnlocked = false; renderAdmin(); showToast('Admin dashboard locked'); });
+['status-filter', 'category-filter', 'admin-search'].forEach((id) => $(id).addEventListener(id === 'admin-search' ? 'input' : 'change', renderAdmin));
+
+$('export-btn').addEventListener('click', () => {
+  const reports = readReports();
+  if (!reports.length) { showToast('There are no reports to export yet.'); return; }
+  const columns = ['id', 'category', 'title', 'description', 'location', 'reporter', 'priority', 'status', 'createdAt', 'updatedAt'];
+  const csvCell = (value) => `"${String(value ?? '').replace(/"/g, '""')}"`;
+  const csv = [columns.join(','), ...reports.map((r) => columns.map((key) => csvCell(r[key])).join(','))].join('\r\n');
+  const blob = new Blob(['\ufeff', csv], { type: 'text/csv;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url; link.download = `campusfix-reports-${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+  showToast('CSV export downloaded');
+});
+
+// Keep open views fresh if the same app is changed in another browser tab.
+window.addEventListener('storage', (event) => {
+  if (event.key === STORAGE_KEY) {
+    const active = document.querySelector('.view:not(.hidden)')?.id;
+    if (active === 'reports-view') renderReports();
+    if (active === 'admin-view' && adminUnlocked) renderAdmin();
+  }
+});
+
+// Start on the report form.
+showView('home');
+
+  </script>
+</body>
+</html>
